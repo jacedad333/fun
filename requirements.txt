@@ -1,0 +1,23 @@
+# Google API libraries
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.110.0
+
+# WordPress and HTTP
+requests==2.31.0
+
+# Flickr API
+flickrapi==2.4.0
+
+# Configuration and environment
+python-dotenv==1.0.0
+
+# HTML/Text processing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+markdown==3.5.1
+
+# CLI and utilities
+click==8.1.7
+colorama==0.4.6

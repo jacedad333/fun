@@ -1,0 +1,37 @@
+{
+  "clients": [
+    {
+      "name": "RSW Auto",
+      "wordpress_site": "https://rswauto.com",
+      "wordpress_username": "admin",
+      "wordpress_app_password": "xxxx xxxx xxxx xxxx",
+      "google_drive_folder_id": "1234567890abcdef",
+      "flickr_enabled": true,
+      "flickr_api_key": "xxxxx",
+      "flickr_api_secret": "xxxxx",
+      "flickr_user_id": "xxxxx",
+      "image_placeholder_behavior": "remove"
+    },
+    {
+      "name": "RSW Euro",
+      "wordpress_site": "https://rsweuro.com",
+      "wordpress_username": "admin",
+      "wordpress_app_password": "xxxx xxxx xxxx xxxx",
+      "google_drive_folder_id": "0987654321fedcba",
+      "flickr_enabled": true,
+      "flickr_api_key": "xxxxx",
+      "flickr_api_secret": "xxxxx",
+      "flickr_user_id": "xxxxx",
+      "image_placeholder_behavior": "remove"
+    },
+    {
+      "name": "LUXE Automotive",
+      "wordpress_site": "https://luxeautomotive.com",
+      "wordpress_username": "admin",
+      "wordpress_app_password": "xxxx xxxx xxxx xxxx",
+      "google_drive_folder_id": "abcdef1234567890",
+      "flickr_enabled": false,
+      "image_placeholder_behavior": "keep"
+    }
+  ]
+}
